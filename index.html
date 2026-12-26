@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MimoKrokodil // Cyber Procedural Animation</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+
+    <div class="hud">
+      <div class="hud-top">
+        <div class="brand">
+          <span class="badge">LIVE PROCEDURAL CANVAS</span>
+          <h1>MIMOKROKODIL<span class="accent">//CYBER</span></h1>
+          <p class="subtitle">Inverse Kinematics · Dynamic Reflections · Web Audio Synth</p>
+        </div>
+
+        <div class="stats" id="stats">
+          <span id="fps">60 FPS</span>
+          <span class="sep">|</span>
+          <span id="bats-count">BATS: 0</span>
+          <span class="sep">|</span>
+          <span id="mode-label">CRUISE MODE</span>
+        </div>
+      </div>
+
+      <div class="hud-bottom">
+        <div class="controls">
+          <button id="btn-roar" class="btn btn-primary" title="Space / Click">
+            <span class="key">SPACE</span> LASER ROAR
+          </button>
+          <button id="btn-overdrive" class="btn btn-neon" title="Key E">
+            <span class="key">E</span> OVERDRIVE
+          </button>
+          <button id="btn-glitch" class="btn" title="Key G">
+            <span class="key">G</span> GLITCH
+          </button>
+          <button id="btn-sound" class="btn" title="Key M">
+            <span class="key">M</span> SOUND: OFF
+          </button>
+          <button id="btn-svg" class="btn btn-ghost" title="Download animated SVG for GitHub README">
+            EXPORT README SVG
+          </button>
+        </div>
+        <div class="hint">
+          Move cursor to guide eye · Click sky to spawn cyber-bat · Click ground to stomp
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
